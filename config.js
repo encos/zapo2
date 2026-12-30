@@ -1,8 +1,8 @@
 export default {
   botName: 'phoenix',
   prefix: '.',
-  ownerNumber: ['16312176248'],
-  pairingNumber: '12495447862',
+  ownerNumber: ['628567890'],
+  pairingNumber: '628567890',
   storeDbFile: './data/store.sqlite',
   sessionDir: './session',
   dbFile: './data/database.json',
